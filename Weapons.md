@@ -98,12 +98,13 @@ Ranged weapons are weapons that fire a projectile and are used in mid- to long-r
 **Marksman Rifles**
 * SVDS
 * MK14
+* SCAR
 
 **Semi-automatic Rifles**
-
+* SKS
 
 **Launchers**
-
+* Grenade Launcher
 
 **Explosives**
 
