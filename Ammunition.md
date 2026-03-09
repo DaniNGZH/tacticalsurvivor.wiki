@@ -2,7 +2,7 @@ Ammunition in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/w
 
 Firearms only accept certain calibers (or sizes) of ammunition. A firearms caliber is determined by the barrel diameter which the firearm is chambered in. Different types of ammunition can be found throughout Tactical Survivor, typically inside various buildings and commonly found inside military installations.
 
-# Ammunitions
+**Ammunitions**
 
 * Flares Ammunition
 * Short Bullet
