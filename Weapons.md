@@ -107,8 +107,8 @@ Ranged weapons are weapons that fire a projectile and are used in mid- to long-r
 * Grenade Launcher `40mm Grenade`
 
 **Explosives**
-* Mine
-* Claymore
+* Mine `Can be activated with Mine Remote Access Tool.`
+* Claymore `Can be activated with Mine Remote Access Tool.`
 * C4 Explosive
 
 **Grenades**
