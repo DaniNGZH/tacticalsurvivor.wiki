@@ -11,7 +11,7 @@ Main Article: [Equipment](https://dayz.fandom.com/wiki/Equipment)
 Equipment, the largest of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any item or tool that can be worn or used for specific purpose. Since equipment covers such a vast array of item types, uses and consumability. Being such a large and broad category, equipment is broken down into several smaller categories, which may in turn have their own subcategories, based on the item's primary use.
 
 * [Base Building](https://dayz.fandom.com/wiki/Equipment#Base_Building)
-* [Clothing](https://dayz.fandom.com/wiki/Equipment#Clothing)
+* [Clothing](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Clothing)
 * [Communication](https://dayz.fandom.com/wiki/Equipment#Communication)
 * [Crafting](https://dayz.fandom.com/wiki/Equipment#Crafting)
 * [Horticulture](https://dayz.fandom.com/wiki/Equipment#Horticulture)
