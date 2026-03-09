@@ -62,22 +62,42 @@ Ranged weapons are weapons that fire a projectile and are used in mid- to long-r
 * Saiga-12
 
 **Submachine Guns**
-
+* UZI
+* MP5K
+* PP-19
+* UMP45
 
 **Assault rifles**
-
+* AKS74U
+* AK74
+* AK108
+* AUG
+* AUG-A2
+* G36-C
+* M16A2
+* Adar
+* AKM
+* M4A1
+* QBZ
 
 **Battle Rifles**
-
+* HK G3
 
 **Bolt-action Rifles**
-
+* Gras
+* Gew.98
+* Berthier
+* Mosin-Nagant
+* Springfield
+* M700
+* AWM
 
 **Lever-action Rifles**
-
+* Winchester
 
 **Marksman Rifles**
-
+* SVDS
+* MK14
 
 **Semi-automatic Rifles**
 
