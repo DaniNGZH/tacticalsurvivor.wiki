@@ -34,9 +34,9 @@ Horticulture equipment is a combination of tools and consumable items used for p
 Light Sources are any [non-worn](https://dayz.fandom.com/wiki/Head_Torch), [portable](https://dayz.fandom.com/wiki/Construction_Light) sources of light a survivor can use to see in the dark or to light up his or her immediate surroundings.
 
 # Medical
-Main Article: [Medical Supplies](https://dayz.fandom.com/wiki/Medical_Supplies)
+Main Article: [Medical Supplies](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Medical-Supplies)
 
-Medical Supplies refers to mostly consumable items used to assist with [injury recovery](https://dayz.fandom.com/wiki/Bandage), [alleviate pain](https://dayz.fandom.com/wiki/Codeine_Pills), [fight disease](https://dayz.fandom.com/wiki/Tetracycline_Pills) or as a [disinfectant](https://dayz.fandom.com/wiki/Chlorine_Tablets). Some of the most important equipment in the game, having readily available medical supplies can mean the difference between life and death.
+Medical Supplies refers to mostly consumable items used to assist with [injury recovery](https://dayz.fandom.com/wiki/Bandage), [alleviate pain](https://dayz.fandom.com/wiki/Codeine_Pills) or [fight disease](https://dayz.fandom.com/wiki/Tetracycline_Pills). Some of the most important equipment in the game, having readily available medical supplies can mean the difference between life and death.
 
 # Personal Storage
 Main Article: [Backpacks](https://dayz.fandom.com/wiki/Backpack)
