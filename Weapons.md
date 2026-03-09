@@ -107,8 +107,14 @@ Ranged weapons are weapons that fire a projectile and are used in mid- to long-r
 * Grenade Launcher
 
 **Explosives**
-
+* Mine
+* Claymore
+* C4 Explosive
 
 **Grenades**
-
-
+* M67
+* Flash Grenade
+* Smoke Grenade
+* Molotov
+* RGN
+* PO-X Grenade
