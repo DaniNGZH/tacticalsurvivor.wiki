@@ -22,4 +22,4 @@ You can find seeds almost everywhere, especially in food shops, or you can get t
 * **Logs:** You can cut down trees with Axes and Saws to get Wooden Logs
 
 **Fiber**
-* **Switchgrass Fiber**: Can be harvested by breaking grass with [tools](https://dayz.fandom.com/wiki/Equipment#Tools) to craft some items.
+* **Switchgrass Fiber**: Can be harvested by cutting grass with [tools](https://dayz.fandom.com/wiki/Equipment#Tools) to craft some items.
