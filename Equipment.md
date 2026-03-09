@@ -39,7 +39,31 @@ Main Article: [Medical Supplies](https://dayz.fandom.com/wiki/Medical_Supplies)
 Medical Supplies refers to mostly consumable items used to assist with [injury recovery](https://dayz.fandom.com/wiki/Bandage), [alleviate pain](https://dayz.fandom.com/wiki/Codeine_Pills), [fight disease](https://dayz.fandom.com/wiki/Tetracycline_Pills) or as a [disinfectant](https://dayz.fandom.com/wiki/Chlorine_Tablets). Some of the most important equipment in the game, having readily available medical supplies can mean the difference between life and death.
 
 # Personal Storage
-Personal Storage equipment refers to several types of items used to provide a survivor with additional [storage space](https://dayz.fandom.com/wiki/Backpack#Comparison_Table), protective containers or liquid storage. Protective containers can be used to house important items in order to prevent them from becoming damaged should the survivor come under attack. A few of the protective containers can even be buried to create a [hidden stash](https://dayz.fandom.com/wiki/Base_Building#Current_Functionality). Liquid containers allow the storage, transportation or consumption of [water](https://dayz.fandom.com/wiki/Character_Status#Hydration) or [gasoline](https://dayz.fandom.com/wiki/Gas_Station).
+Main Article: [Backpacks](https://dayz.fandom.com/wiki/Backpack)
 
-Backpacks
-  Main Article: [Backpacks](https://dayz.fandom.com/wiki/Backpack)
+Personal Storage equipment refers to several Backpacks used to provide a survivor with additional [storage space](https://dayz.fandom.com/wiki/Backpack#Comparison_Table). 
+
+# Power Source
+
+Power Source is a consumable item, the Battery. It used to provide electric power to the Flashlight. Hold the Battery in your left hand while holding a Flashlight in your main hand and right click to put the Battery inside the Flashlight.
+
+# Protective Gear
+
+Protective Gear is equipment worn by a survivor to provide a layer of protection against a variety of external threats including: [physical](https://dayz.fandom.com/wiki/Character_Status#Injuries) and [chemical](https://dayz.fandom.com/wiki/NBC_Hood). Protective gear usually comes in the form of [headgear](https://dayz.fandom.com/wiki/Assault_Helmet), [face masks](https://dayz.fandom.com/wiki/Gas_Mask) or [vests](https://dayz.fandom.com/wiki/Stab_Vest).
+
+# Survival
+Main Article: [Survival](https://dayz.fandom.com/wiki/Survival)
+
+Survival equipment refers to items that are meant to assist a survivor in navigate and survive in their environment (e.g., [Compass](https://dayz.fandom.com/wiki/Compass), [Map](https://dayz.fandom.com/wiki/Map), etc.).
+
+# Tools
+Main Article: Tools
+
+Tools is a category of equipment that covers handheld items used to perform a specific job or task. Generally, these tasks are related, but not limited, to things like construction, harvesting and mining resources or deconstruction.
+
+# Misc.
+
+Miscellaneous equipment are items that generally have a single specific use not covered by any of the categories above.
+
+* Handcuffs: You can handcuff others to access their inventory and prevent them to use any items.
+* Bear Trap: You can place it down everywhere. If someone walks over it the trap will break their legs.
