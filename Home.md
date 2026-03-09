@@ -11,8 +11,8 @@ Welcome to the Tactical Survivor Wiki, Survivor!
 * [Resources](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Resources)
 * [Weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons)
 * [Ammunition](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Ammunition)
+* [Attachments](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapon-Attachments)
 
-[Attachments](https://dayz.fandom.com/wiki/Attachments)
 [Magazines](https://dayz.fandom.com/wiki/Magazines)
 [Survival](https://dayz.fandom.com/wiki/Survival)
 [Character Status](https://dayz.fandom.com/wiki/Character_Status)
