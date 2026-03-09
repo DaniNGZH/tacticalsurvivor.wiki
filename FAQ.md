@@ -6,16 +6,16 @@ The easiest way to download is using the [Curseforge Launcher](https://www.curse
 # What are the system requirements for Tactical Survivor?
 
 **Minimum:**
-* Processor: Intel Core i3 or equivalent
-* Memory: 4 GB RAM
-* Graphics: Integrated graphics or NVIDIA GeForce GTX 750
-* Hard Drive: 1 GB available space
+* Processor: `Intel Core i3 or equivalent`
+* Memory: `4 GB RAM`
+* Graphics: `Integrated graphics or NVIDIA GeForce GTX 750`
+* Hard Drive: `1 GB available space`
 
 **Recommended:**
-* Processor: Intel Core i5 or better
-* Memory: 8 GB RAM or more
-* Graphics: NVIDIA GeForce GTX 1060 or equivalent
-* Hard Drive: 5 GB available space (SSD recommended)
+* Processor: `Intel Core i5 or better`
+* Memory: `8 GB RAM or more`
+* Graphics: `NVIDIA GeForce GTX 1060 or equivalent`
+* Hard Drive: `5 GB available space (SSD recommended)`
 
 # Tactical Survivor isn't working for me! How do I fix it?
 
