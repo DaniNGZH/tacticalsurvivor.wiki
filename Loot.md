@@ -10,53 +10,53 @@ Main Article: [Equipment](https://dayz.fandom.com/wiki/Equipment)
 
 Equipment, the largest of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any item or tool that can be worn or used for specific purpose. Since equipment covers such a vast array of item types, uses and consumability. Being such a large and broad category, equipment is broken down into several smaller categories, which may in turn have their own subcategories, based on the item's primary use.
 
-[Base Building](https://dayz.fandom.com/wiki/Equipment#Base_Building)
-[Clothing](https://dayz.fandom.com/wiki/Equipment#Clothing)
-[Communication](https://dayz.fandom.com/wiki/Equipment#Communication)
-[Crafting](https://dayz.fandom.com/wiki/Equipment#Crafting)
-[Horticulture](https://dayz.fandom.com/wiki/Equipment#Horticulture)
-[Light Sources](https://dayz.fandom.com/wiki/Equipment#Light_Sources)
-[Medical](https://dayz.fandom.com/wiki/Equipment#Medical)
-[Storage](https://dayz.fandom.com/wiki/Equipment#Personal_Storage)
-[Power Source](https://dayz.fandom.com/wiki/Equipment#Power_Source)
-[Protective Gear](https://dayz.fandom.com/wiki/Equipment#Protective_Gear)
-[Survival](https://dayz.fandom.com/wiki/Equipment#Survival)
-[Tools](https://dayz.fandom.com/wiki/Equipment#Tools)
-[Helicopter Parts](https://dayz.fandom.com/wiki/Equipment#Vehicle_Parts)
-[Miscellaneous](https://dayz.fandom.com/wiki/Equipment#Misc.)
+* [Base Building](https://dayz.fandom.com/wiki/Equipment#Base_Building)
+* [Clothing](https://dayz.fandom.com/wiki/Equipment#Clothing)
+* [Communication](https://dayz.fandom.com/wiki/Equipment#Communication)
+* [Crafting](https://dayz.fandom.com/wiki/Equipment#Crafting)
+* [Horticulture](https://dayz.fandom.com/wiki/Equipment#Horticulture)
+* [Light Sources](https://dayz.fandom.com/wiki/Equipment#Light_Sources)
+* [Medical](https://dayz.fandom.com/wiki/Equipment#Medical)
+* [Storage](https://dayz.fandom.com/wiki/Equipment#Personal_Storage)
+* [Power Source](https://dayz.fandom.com/wiki/Equipment#Power_Source)
+* [Protective Gear](https://dayz.fandom.com/wiki/Equipment#Protective_Gear)
+* [Survival](https://dayz.fandom.com/wiki/Equipment#Survival)
+* [Tools](https://dayz.fandom.com/wiki/Equipment#Tools)
+* [Helicopter Parts](https://dayz.fandom.com/wiki/Equipment#Vehicle_Parts)
+* [Miscellaneous](https://dayz.fandom.com/wiki/Equipment#Misc.)
 
 # Food & Drink
 Main Article: [Food & Drink](https://dayz.fandom.com/wiki/Food_and_Drink)
 
 Food & Drink, one of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any item or liquid that can be consumed by a [survivor](https://dayz.fandom.com/wiki/Survivors) for sustenance. Used to replenish a survivor's [energy](https://dayz.fandom.com/wiki/Energy) and [hydration](https://dayz.fandom.com/wiki/Water).
 
-[Prepackaged](https://dayz.fandom.com/wiki/Food_and_Drink#Canned_Goods)
-[Fruits](https://dayz.fandom.com/wiki/Food_and_Drink#Fruits)
-[Vegetables](https://dayz.fandom.com/wiki/Food_and_Drink#Vegetables)
-[Meats](https://dayz.fandom.com/wiki/Food_and_Drink#Meats)
-[Canned Drinks](https://dayz.fandom.com/wiki/Food_and_Drink#Drinks)
-[Water](https://dayz.fandom.com/wiki/Food_and_Drink#Drinks)bottle New
+* [Prepackaged](https://dayz.fandom.com/wiki/Food_and_Drink#Canned_Goods)
+* [Fruits](https://dayz.fandom.com/wiki/Food_and_Drink#Fruits)
+* [Vegetables](https://dayz.fandom.com/wiki/Food_and_Drink#Vegetables)
+* [Meats](https://dayz.fandom.com/wiki/Food_and_Drink#Meats)
+* [Canned Drinks](https://dayz.fandom.com/wiki/Food_and_Drink#Drinks)
+* [Water](https://dayz.fandom.com/wiki/Food_and_Drink#Drinks)
 
 # Resources
 Main Article: [Resources](https://dayz.fandom.com/wiki/Resources)
 
 Resources, one of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any item or material whose primary purpose is either in the creation of another object or as a fuel source. Additionally, resources do not spawn like normal items. They instead must be harvested or collected from the [landscape](https://dayz.fandom.com/wiki/Landscape), [vegetation](https://dayz.fandom.com/wiki/Vegetation), [wildlife](https://dayz.fandom.com/wiki/Wildlife) or other specific locations.
 
-[Vegetation](https://dayz.fandom.com/wiki/Resources#Vegetation)
-[Landscape](https://dayz.fandom.com/wiki/Resources#Landscape)
-[Man-made](https://dayz.fandom.com/wiki/Resources#Man-made)
+* [Vegetation](https://dayz.fandom.com/wiki/Resources#Vegetation)
+* [Landscape](https://dayz.fandom.com/wiki/Resources#Landscape)
+* [Man-made](https://dayz.fandom.com/wiki/Resources#Man-made)
 
 # Weapons
 Main Article: [Weapons](https://dayz.fandom.com/wiki/Weapons)
 
 Weapons, one of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any wield-able item that a player can use to injure or kill [wildlife](https://dayz.fandom.com/wiki/Wildlife), the [Infected](https://dayz.fandom.com/wiki/Infected) or even other [survivors](https://dayz.fandom.com/wiki/Survivors). Weapons also includes [ammunition](https://dayz.fandom.com/wiki/Ammunition) and [attachments](https://dayz.fandom.com/wiki/Attachments) used with firearms or other [ranged weapons](https://dayz.fandom.com/wiki/Weapons#Ranged_Weapons).
 
-[Melee](https://dayz.fandom.com/wiki/Weapons#Melee_Weapons)
-[Ranged](https://dayz.fandom.com/wiki/Weapons#Ranged_Weapons)
-[Explosive](https://dayz.fandom.com/wiki/Weapons#Explosives)
-[Attachments](https://dayz.fandom.com/wiki/Attachments)
-[Magazines](https://dayz.fandom.com/wiki/Magazines)
-[Ammunition](https://dayz.fandom.com/wiki/Ammunition)
+* [Melee](https://dayz.fandom.com/wiki/Weapons#Melee_Weapons)
+* [Ranged](https://dayz.fandom.com/wiki/Weapons#Ranged_Weapons)
+* [Explosive](https://dayz.fandom.com/wiki/Weapons#Explosives)
+* [Attachments](https://dayz.fandom.com/wiki/Attachments)
+* [Magazines](https://dayz.fandom.com/wiki/Magazines)
+* [Ammunition](https://dayz.fandom.com/wiki/Ammunition)
 
 # Loot Spawning
 Main Article: [Loot Spawning](https://dayz.fandom.com/wiki/Central_Loot_Economy#Loot_Spawning)
