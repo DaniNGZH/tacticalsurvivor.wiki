@@ -47,12 +47,12 @@ Resources, one of the four primary categories of loot in [Tactical Survivor](htt
 # Weapons
 Main Article: [Weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons)
 
-Weapons, one of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any wield-able item that a player can use to injure or kill [wildlife](https://dayz.fandom.com/wiki/Wildlife), the [Infected](https://dayz.fandom.com/wiki/Infected) or even other [survivors](https://dayz.fandom.com/wiki/Survivors). Weapons also includes [ammunition](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Ammunition) and [attachments](https://dayz.fandom.com/wiki/Attachments) used with firearms or other [ranged weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons).
+Weapons, one of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any wield-able item that a player can use to injure or kill [wildlife](https://dayz.fandom.com/wiki/Wildlife), the [Infected](https://dayz.fandom.com/wiki/Infected) or even other [survivors](https://dayz.fandom.com/wiki/Survivors). Weapons also includes [ammunition](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Ammunition) and [attachments](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapon-Attachments) used with firearms or other [ranged weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons).
 
 * [Melee](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons)
 * [Ranged](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons)
 * [Explosive](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons)
-* [Attachments]()
+* [Attachments](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapon-Attachments)
 * [Ammunition](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Ammunition)
 
 # Loot Spawning
