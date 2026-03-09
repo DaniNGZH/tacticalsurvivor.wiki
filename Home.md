@@ -6,8 +6,8 @@ Welcome to the Tactical Survivor Wiki, Survivor!
 # [Loot](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Loot)
 * [Clothing](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Clothing)
 * [Equipment](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Equipment)
+* [Food and Drink](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Food-and-Drink)
 
-[Food and Drink](https://dayz.fandom.com/wiki/Food_and_Drink)
 [Medical Supplies](https://dayz.fandom.com/wiki/Medical_Supplies)
 [Resources](https://dayz.fandom.com/wiki/Resources)
 [Vehicles](https://dayz.fandom.com/wiki/Vehicles)
