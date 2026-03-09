@@ -1,0 +1,6 @@
+Loot refers to any item that can be found, crafted or harvested and used by a [Survivor](https://dayz.fandom.com/wiki/Survivors). Loot can be found in almost all enterable buildings (e.g., houses, hospitals, barns), and in the vicinity of dynamic event spawns like Airdrop events. It can also be picked up from other players and found on the corpses of the infected. In addition to items spawning individually, they can also be found inside of backpacks.
+
+# Types of Loot
+To better organize [Tactical Survivor](https://dayz.fandom.com/wiki/DayZ) 900+ items, every item has been sorted into one of four primary categories of loot based on the type of item it is. Items sorted into these categories: [Equipment](https://dayz.fandom.com/wiki/Loot#Equipment), [Food & Drink](https://dayz.fandom.com/wiki/Loot#Food_&_Drink), [Resources](https://dayz.fandom.com/wiki/Loot#Resources), and [Weapons](https://dayz.fandom.com/wiki/Loot#Weapons), may then be additionally sorted into subcategories.
+
+Below is a brief overview of each of the four primary categories and the types of loot they contain.
