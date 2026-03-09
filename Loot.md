@@ -1,7 +1,7 @@
 Loot refers to any item that can be found, crafted or harvested and used by a [Survivor](https://dayz.fandom.com/wiki/Survivors). Loot can be found in almost all enterable buildings (e.g., houses, hospitals, barns), and in the vicinity of dynamic event spawns like Airdrop events. It can also be picked up from other players and found on the corpses of the infected. In addition to items spawning individually, they can also be found inside of backpacks.
 
 # Types of Loot
-To better organize [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor) 500+ items, every item has been sorted into one of four primary categories of loot based on the type of item it is. Items sorted into these categories: [Equipment](https://dayz.fandom.com/wiki/Loot#Equipment), [Food & Drink](https://dayz.fandom.com/wiki/Loot#Food_&_Drink), [Resources](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Resources), and [Weapons](https://dayz.fandom.com/wiki/Loot#Weapons), may then be additionally sorted into subcategories.
+To better organize [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor) 500+ items, every item has been sorted into one of four primary categories of loot based on the type of item it is. Items sorted into these categories: [Equipment](https://dayz.fandom.com/wiki/Loot#Equipment), [Food & Drink](https://dayz.fandom.com/wiki/Loot#Food_&_Drink), [Resources](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Resources), and [Weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons), may then be additionally sorted into subcategories.
 
 Below is a brief overview of each of the four primary categories and the types of loot they contain.
 
@@ -45,16 +45,16 @@ Resources, one of the four primary categories of loot in [Tactical Survivor](htt
 * [Vegetation](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Resources)
 
 # Weapons
-Main Article: [Weapons](https://dayz.fandom.com/wiki/Weapons)
+Main Article: [Weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons)
 
-Weapons, one of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any wield-able item that a player can use to injure or kill [wildlife](https://dayz.fandom.com/wiki/Wildlife), the [Infected](https://dayz.fandom.com/wiki/Infected) or even other [survivors](https://dayz.fandom.com/wiki/Survivors). Weapons also includes [ammunition](https://dayz.fandom.com/wiki/Ammunition) and [attachments](https://dayz.fandom.com/wiki/Attachments) used with firearms or other [ranged weapons](https://dayz.fandom.com/wiki/Weapons#Ranged_Weapons).
+Weapons, one of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any wield-able item that a player can use to injure or kill [wildlife](https://dayz.fandom.com/wiki/Wildlife), the [Infected](https://dayz.fandom.com/wiki/Infected) or even other [survivors](https://dayz.fandom.com/wiki/Survivors). Weapons also includes [ammunition](https://dayz.fandom.com/wiki/Ammunition) and [attachments](https://dayz.fandom.com/wiki/Attachments) used with firearms or other [ranged weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons).
 
-* [Melee](https://dayz.fandom.com/wiki/Weapons#Melee_Weapons)
-* [Ranged](https://dayz.fandom.com/wiki/Weapons#Ranged_Weapons)
-* [Explosive](https://dayz.fandom.com/wiki/Weapons#Explosives)
-* [Attachments](https://dayz.fandom.com/wiki/Attachments)
-* [Magazines](https://dayz.fandom.com/wiki/Magazines)
-* [Ammunition](https://dayz.fandom.com/wiki/Ammunition)
+* Melee
+* Ranged
+* Explosive
+* Attachments
+* Magazines
+* Ammunition
 
 # Loot Spawning
 Main Article: [Loot Spawning](https://dayz.fandom.com/wiki/Central_Loot_Economy#Loot_Spawning)
