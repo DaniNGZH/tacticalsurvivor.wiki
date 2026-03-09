@@ -8,3 +8,4 @@ Almost all clothing in Tactical Survivor provides some type of benefit to the we
 * Quickbar bonus: `How many extra quick bar slots this item adds.`
 * Durability: `Maximum health of the item.`
 * Insulation: `How much heat the clothing item helps retain.`
+* Protection: `Reduces damage to health and the amount of shock from damage.`
