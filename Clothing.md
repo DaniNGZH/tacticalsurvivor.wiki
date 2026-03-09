@@ -1,0 +1,1 @@
+In Tactucal Survivor, Clothing refers to any equipment, fabric, or material that a player's character can wear on his or her person for visual and/or protective purposes. Certain types of clothing are typically only found in areas appropriate to that specific type of clothing (e.g., military clothing in military areas).
