@@ -9,9 +9,9 @@ Welcome to the Tactical Survivor Wiki, Survivor!
 * [Food and Drink](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Food-and-Drink)
 * [Medical Supplies](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Medical-Supplies)
 * [Resources](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Resources)
-- [Weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons)
+* [Weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons)
+* [Ammunition](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Ammunition)
 
-[Ammunition](https://dayz.fandom.com/wiki/Ammunition)
 [Attachments](https://dayz.fandom.com/wiki/Attachments)
 [Magazines](https://dayz.fandom.com/wiki/Magazines)
 [Survival](https://dayz.fandom.com/wiki/Survival)
