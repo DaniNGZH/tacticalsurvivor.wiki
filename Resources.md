@@ -7,6 +7,7 @@ Resources in this category are harvested and collected from the [Wildlife](https
 
 # Vegetation
 Resources in this category are harvested and collected from the [Vegetation](https://dayz.fandom.com/wiki/Vegetation) around [Chernarus](https://dayz.fandom.com/wiki/Chernarus). These items are used in [Horticulture](https://dayz.fandom.com/wiki/Horticulture), [Base Building](https://dayz.fandom.com/wiki/Base_Building) and in making [tools](https://dayz.fandom.com/wiki/Equipment#Tools) and [weapons](https://dayz.fandom.com/wiki/Weapons).
+You can find seeds almost everywhere, especially in food shops, or you can get them with a small chance by cutting down grass.
 
 **Seeds**
 * White Widow Seeds
@@ -21,4 +22,4 @@ Resources in this category are harvested and collected from the [Vegetation](htt
 * **Logs:** You can cut down trees with Axes and Saws to get Wooden Logs
 
 **Fiber**
-* **Switchgrass Fiber**: Can be harvested by breaking grass with [tools](https://dayz.fandom.com/wiki/Equipment#Tools).
+* **Switchgrass Fiber**: Can be harvested by breaking grass with [tools](https://dayz.fandom.com/wiki/Equipment#Tools) to craft some items.
