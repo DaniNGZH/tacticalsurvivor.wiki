@@ -39,72 +39,72 @@ Melee weapons are items or [tools](https://github.com/DaniNGZH/tacticalsurvivor/
 Ranged weapons are weapons that fire a projectile and are used in mid- to long-range combat.
 
 **Handguns**
-* Makarov
-* Glock 17
-* M17
-* Colt M
-* M1911
-* Webely Flare Gun
-* MKII
-* Webley
-* P320
-* Deagle
-* Golden Deagle
-* CZ 75
-* Glock 18
+* Makarov `Short Bullet`
+* Glock 17 `9mm Bullet`
+* M17 `9mm Bullet`
+* Colt M `Short Bullet`
+* M1911 `.45 ACP Bullet`
+* Webely Flare Gun `Flare Ammunition`
+* MKII `Medium Bullet`
+* Webley `Medium Bullet`
+* P320 `.45 ACP Bullet`
+* Deagle `.50 AE`
+* Golden Deagle `.357 Magnum`
+* CZ 75 `9mm Bullet`
+* Glock 18 `9mm Bullet`
 
 **Shotguns**
-* DB2-Durin
-* Hammer-Action Shotgun
-* DB4-Ursus
-* M870
-* M870 Tactical
-* Saiga-12
+* DB2-Durin `12 Gauge Bullet`
+* Hammer-Action Shotgun `12 Gauge Bullet`
+* DB4-Ursus `12 Gauge Bullet`
+* M870 `12 Gauge Bullet`
+* M870 Tactical `12 Gauge Bullet`
+* Saiga-12 `12 Gauge Bullet`
 
 **Submachine Guns**
-* UZI
-* MP5K
-* PP-19
-* UMP45
+* UZI `9mm Bullet`
+* MP5K `9mm Bullet`
+* PP-19 `9mm Bullet`
+* UMP45 `.45 ACP Bullet`
 
 **Assault rifles**
-* AKS74U
-* AK74
-* AK108
-* AUG
-* AUG-A2
-* G36-C
-* M16A2
-* Adar
-* AKM
-* M4A1
-* QBZ
+* AKS74U `5.45x39mm Bullet`
+* AK74 `5.45x39mm Bullet`
+* AK108 `5.56x45mm Bullet`
+* AUG `5.56x45mm Bullet`
+* AUG-A2 `5.56x45mm Bullet`
+* G36-C `5.56x45mm Bullet`
+* M16A2 `5.56x45mm Bullet`
+* Adar `5.56x45mm Bullet`
+* AKM `7.62x39mm Bullet`
+* M4A1 `5.56x45mm Bullet`
+* QBZ `5.8mm DBP87 Bullet`
 
 **Battle Rifles**
-* HK G3
+* HK G3 `.308 Winchester Bullet`
 
 **Bolt-action Rifles**
-* Gras
-* Gew.98
-* Berthier
-* Mosin-Nagant
-* Springfield
-* M700
-* AWM
+* Gras `Medium Bullet`
+* Gew.98 `Long Bullet`
+* Berthier `Long Bullet`
+* Mosin-Nagant `Long Bullet`
+* Springfield `Long Bullet`
+* M700 `.30-06 Springfield Bullet`
+* AWM `.338 Lapua Bullet`
 
 **Lever-action Rifles**
-* Winchester
+* Winchester `Medium Bullet`
 
 **Marksman Rifles**
-* SVDS
-* MK14
-* SCAR
+* SVDS `7.62x54mm Bullet`
+* MK14 `.308 Winchester Bullet`
+* SCAR `6.5 Creedmoor Bullet`
 
 **Semi-automatic Rifles**
-* SKS
+* SKS `7.62x39mm Bullet`
 
 **Launchers**
-* Grenade Launcher
+* Grenade Launcher `40mm Grenade`
 
 **Explosives**
 * Mine
