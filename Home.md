@@ -1,20 +1,12 @@
 Welcome to the Tactical Survivor Wiki, Survivor!
 
 # About Tactical Survivor
-[Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor) / [FAQ](https://github.com/DaniNGZH/tacticalsurvivor/wiki/FAQ)
-[DayZ Frostline](https://dayz.fandom.com/wiki/DayZ_Frostline)
-[Changelog](https://dayz.fandom.com/wiki/Changelog)
-[DayZ Experimental](https://dayz.fandom.com/wiki/Experimental)
-[Controls](https://dayz.fandom.com/wiki/Game_Controls)
-[User Interface](https://dayz.fandom.com/wiki/User_Interface)
-[Settings](https://dayz.fandom.com/wiki/Settings)
-[Servers](https://dayz.fandom.com/wiki/Servers)
-[Achievements](https://dayz.fandom.com/wiki/Achievements)
-[Development](https://dayz.fandom.com/wiki/Development) & [Developers](https://dayz.fandom.com/wiki/Developers)
-[Holidays and Events](https://dayz.fandom.com/wiki/Holidays_and_Events)
-[Loot](https://dayz.fandom.com/wiki/Loot)
-[Clothing](https://dayz.fandom.com/wiki/Clothing)
-[Equipment](https://dayz.fandom.com/wiki/Equipment)
+* [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor) / [FAQ](https://github.com/DaniNGZH/tacticalsurvivor/wiki/FAQ)
+
+# [Loot](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Loot)
+* [Clothing](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Clothing)
+* [Equipment](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Equipment)
+
 [Food and Drink](https://dayz.fandom.com/wiki/Food_and_Drink)
 [Medical Supplies](https://dayz.fandom.com/wiki/Medical_Supplies)
 [Resources](https://dayz.fandom.com/wiki/Resources)
