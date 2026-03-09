@@ -38,13 +38,11 @@ Food & Drink, one of the four primary categories of loot in [Tactical Survivor](
 * [Water](https://dayz.fandom.com/wiki/Food_and_Drink#Drinks)
 
 # Resources
-Main Article: [Resources](https://dayz.fandom.com/wiki/Resources)
+Main Article: [Resources](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Resources)
 
 Resources, one of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), refers to any item or material whose primary purpose is either in the creation of another object or as a fuel source. Additionally, resources do not spawn like normal items. They instead must be harvested or collected from the [landscape](https://dayz.fandom.com/wiki/Landscape), [vegetation](https://dayz.fandom.com/wiki/Vegetation), [wildlife](https://dayz.fandom.com/wiki/Wildlife) or other specific locations.
 
-* [Vegetation](https://dayz.fandom.com/wiki/Resources#Vegetation)
-* [Landscape](https://dayz.fandom.com/wiki/Resources#Landscape)
-* [Man-made](https://dayz.fandom.com/wiki/Resources#Man-made)
+* [Vegetation](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Resources)
 
 # Weapons
 Main Article: [Weapons](https://dayz.fandom.com/wiki/Weapons)
