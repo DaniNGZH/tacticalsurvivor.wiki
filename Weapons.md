@@ -39,10 +39,27 @@ Melee weapons are items or [tools](https://github.com/DaniNGZH/tacticalsurvivor/
 Ranged weapons are weapons that fire a projectile and are used in mid- to long-range combat.
 
 **Handguns**
-
+* Makarov
+* Glock 17
+* M17
+* Colt M
+* M1911
+* Webely Flare Gun
+* MKII
+* Webley
+* P320
+* Deagle
+* Golden Deagle
+* CZ 75
+* Glock 18
 
 **Shotguns**
-
+* DB2-Durin
+* Hammer-Action Shotgun
+* DB4-Ursus
+* M870
+* M870 Tactical
+* Saiga-12
 
 **Submachine Guns**
 
