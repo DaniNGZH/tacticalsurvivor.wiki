@@ -3,7 +3,7 @@ Resources, one of the four primary categories of [loot](https://github.com/DaniN
 # Wildlife
 Resources in this category are harvested and collected from the [Wildlife](https://dayz.fandom.com/wiki/Wildlife) around [Chernarus](https://dayz.fandom.com/wiki/Chernarus). 
 
-* The bones can be used for crafting a Bone Knife.
+* Bones can be used for crafting a Bone Knife.
 
 # Vegetation
 Resources in this category are harvested and collected from the [Vegetation](https://dayz.fandom.com/wiki/Vegetation) around [Chernarus](https://dayz.fandom.com/wiki/Chernarus). These items are used in [Horticulture](https://dayz.fandom.com/wiki/Horticulture), [Base Building](https://dayz.fandom.com/wiki/Base_Building) and in making [tools](https://dayz.fandom.com/wiki/Equipment#Tools) and [weapons](https://dayz.fandom.com/wiki/Weapons).
