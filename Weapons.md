@@ -1,6 +1,7 @@
 Weapons are one of the four primary categories of loot in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor). Weapons refers to any wield-able item that a player can use to injure or kill [wildlife](https://dayz.fandom.com/wiki/Wildlife), the [Infected](https://dayz.fandom.com/wiki/Infected), or even other [survivors](https://dayz.fandom.com/wiki/Survivors). Weapons also includes [ammunition](https://dayz.fandom.com/wiki/Ammunition) and [attachments](https://dayz.fandom.com/wiki/Attachments) used with firearms or other [ranged weapons](https://dayz.fandom.com/wiki/Weapons#Ranged_Weapons). Most weapons in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor) are closely modeled after their real-world counterparts and behave as such. There are several types of weapons, organized by their primary combat use.
 
 # Melee Weapons
+
 Melee weapons are items or [tools](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Equipment) that are used in close-range combat. Since just about any usable object can be used as a makeshift weapon in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor), items that are listed in this category either have use only as a melee weapon or deal a significant amount of damage, relative to other items, when used as a weapon.
 
 **Blade**
@@ -32,3 +33,44 @@ Melee weapons are items or [tools](https://github.com/DaniNGZH/tacticalsurvivor/
 * F Type Wrench
 * Crowbar
 * Sledge Hammer: `Can break Level 2 base walls.`
+
+# Ranged Weapons
+
+Ranged weapons are weapons that fire a projectile and are used in mid- to long-range combat.
+
+**Handguns**
+
+
+**Shotguns**
+
+
+**Submachine Guns**
+
+
+**Assault rifles**
+
+
+**Battle Rifles**
+
+
+**Bolt-action Rifles**
+
+
+**Lever-action Rifles**
+
+
+**Marksman Rifles**
+
+
+**Semi-automatic Rifles**
+
+
+**Launchers**
+
+
+**Explosives**
+
+
+**Grenades**
+
+
