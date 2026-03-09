@@ -1,7 +1,7 @@
 Welcome to the Tactical Survivor Wiki, Survivor!
 
-About DayZ
-[DayZ](https://dayz.fandom.com/wiki/DayZ) / [FAQ](https://dayz.fandom.com/wiki/DayZ/FAQ)
+# About Tactical Survivor
+[Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor) / [FAQ](https://github.com/DaniNGZH/tacticalsurvivor/wiki/FAQ)
 [DayZ Frostline](https://dayz.fandom.com/wiki/DayZ_Frostline)
 [Changelog](https://dayz.fandom.com/wiki/Changelog)
 [DayZ Experimental](https://dayz.fandom.com/wiki/Experimental)
