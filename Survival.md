@@ -35,9 +35,9 @@ While most of a player's basic needs can be fulfilled with some looting, a trip 
 ***
 
 # [Hunting](https://dayz.fandom.com/wiki/Hunting) & [Fishing](https://dayz.fandom.com/wiki/Fishing)
-The wildlife in Dayz is diverse and useful to players. When you hunt and kill an animal such as a [Deer](https://dayz.fandom.com/wiki/Deer), they can be skinned and harvested for both a pelt and meat. Their pelt can be used to make leather items and the meat can be cooked and then eaten for sustenance. Fish are similarly useful, although only meat is gained from harvesting a fish.
+The wildlife in Tactical Survivor is diverse and useful to players. When you hunt and kill an animal such as a [Deer](https://dayz.fandom.com/wiki/Deer), they can be skinned and harvested for both a pelt and meat. Their pelt can be used to make leather items and the meat can be cooked and then eaten for sustenance. Fish are similarly useful, although only meat is gained from harvesting a fish.
 
-Engaging in these activities only requires the appropriate killing tool ([weapons](https://dayz.fandom.com/wiki/Weapons) or [fishing rods or traps](https://dayz.fandom.com/wiki/Fishing)), and something to skin it with (some type of [knife](https://dayz.fandom.com/wiki/Knife)).[Hunting](https://dayz.fandom.com/wiki/Hunting) & [Fishing](https://dayz.fandom.com/wiki/Fishing)
-The wildlife in Dayz is diverse and useful to players. When you hunt and kill an animal such as a [Deer](https://dayz.fandom.com/wiki/Deer), they can be skinned and harvested for both a pelt and meat. Their pelt can be used to make leather items and the meat can be cooked and then eaten for sustenance. Fish are similarly useful, although only meat is gained from harvesting a fish.
+Engaging in these activities only requires the appropriate killing tool ([weapons](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons) or [fishing rods or traps](https://dayz.fandom.com/wiki/Fishing)).
 
-Engaging in these activities only requires the appropriate killing tool ([weapons](https://dayz.fandom.com/wiki/Weapons) or [fishing rods or traps](https://dayz.fandom.com/wiki/Fishing)), and something to skin it with (some type of [knife](https://dayz.fandom.com/wiki/Knife)).
+# [Horticulture](https://dayz.fandom.com/wiki/Horticulture)
+Growing and harvesting your own plants is another means of living off the land rather than looting for food and supplies. This is possible by findying and placing down a farmland. You can only place it down on a base floor. Growing plants requires farmland, seeds, and lightning. Once plants are grown, you can harvest seeds with farmig tools such as a scythe or a farm fork in order to perpetuate the cycle of growing.
