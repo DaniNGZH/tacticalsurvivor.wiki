@@ -3,6 +3,8 @@ Survival is the primary goal in [Tactical Survivor](https://github.com/DaniNGZH/
 # Meeting Basic Needs
 Every player has basic needs that have to be tended to regardless of whatever else you are doing. Failing to pay attention to any one of these elements for long enough will almost certainly result in misfortune. While each is its own separate goal, collectively they work to keep the player stable and able to perform more advanced tasks.
 
+***
+
 # [Food](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Food-and-Drink)
 You will need to eat food regularly to keep up your [energy](https://dayz.fandom.com/wiki/Energy) for several reasons. When energy and water levels are both at the required level, you will [naturally regenerate](https://dayz.fandom.com/wiki/Natural_Regeneration) blood and then eventually regenerate [health](https://dayz.fandom.com/wiki/Health) as well. Keeping your energy as close to its peak as possible ensures that you are able to rapidly recover from illness or injury in addition to being as quick and limber as possible in your movements.
 
@@ -29,6 +31,8 @@ The ender of many a character, combat is the catch-all term for violent conflict
 
 # Advanced Survival
 While most of a player's basic needs can be fulfilled with some looting, a trip to a pond, and a house to stay in, most people have bigger ambitions. Players who wish to travel will need to carry supplies with them in addition to gathering more as they go. Additionally, some may choose a playstyle that is skewed more towards staying in the wilderness. The advice below is broken down by category and will discuss different ways you can aid in your own survival by taking advantage of what is around you.
+
+***
 
 # [Hunting](https://dayz.fandom.com/wiki/Hunting) & [Fishing](https://dayz.fandom.com/wiki/Fishing)
 The wildlife in Dayz is diverse and useful to players. When you hunt and kill an animal such as a [Deer](https://dayz.fandom.com/wiki/Deer), they can be skinned and harvested for both a pelt and meat. Their pelt can be used to make leather items and the meat can be cooked and then eaten for sustenance. Fish are similarly useful, although only meat is gained from harvesting a fish.
