@@ -1,0 +1,15 @@
+Survival is the primary goal in [Tactical Survivor](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Tactical-Survivor). Your success is dependent upon being able to [navigate](https://dayz.fandom.com/wiki/Navigating) the terrain, [defend yourself](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Weapons) from threats, and deal with problems such as [health issues](https://dayz.fandom.com/wiki/Character_Status) when they arise.
+
+# Meeting Basic Needs
+Every player has basic needs that have to be tended to regardless of whatever else you are doing. Failing to pay attention to any one of these elements for long enough will almost certainly result in misfortune. While each is its own separate goal, collectively they work to keep the player stable and able to perform more advanced tasks.
+
+# [Food](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Food-and-Drink)
+You will need to eat food regularly to keep up your [energy](https://dayz.fandom.com/wiki/Energy) for several reasons. When energy and water levels are both at the required level, you will [naturally regenerate](https://dayz.fandom.com/wiki/Natural_Regeneration) blood and then eventually regenerate [health](https://dayz.fandom.com/wiki/Health) as well. Keeping your energy as close to its peak as possible ensures that you are able to rapidly recover from illness or injury in addition to being as quick and limber as possible in your movements.
+
+Things to eat can be acquired by [looting](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Loot) buildings, [hunting](https://dayz.fandom.com/wiki/Hunting), or [fishing](https://dayz.fandom.com/wiki/Fishing). Eating food fills your [stomach](https://dayz.fandom.com/wiki/Stomach) and gives you energy. Note that some [fruits](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Food-and-Drink) and [vegetables](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Food-and-Drink) may be rotten, and are unsafe to eat no matter their condition. You may potentially get [poisoning](https://dayz.fandom.com/wiki/Poisoning) or [salmonella](https://dayz.fandom.com/wiki/Salmonella) from consuming rotten, [uncooked](https://dayz.fandom.com/wiki/Cooking), burnt, or poisonous food.
+
+# [Water](https://github.com/DaniNGZH/tacticalsurvivor/wiki/Food-and-Drink)
+Just as important as food is your need for water. Water is usually easier to come by however, as players can drink from any freshwater source such as a [water pump](https://dayz.fandom.com/wiki/Water_Pumps), pond, or river. Keep in mind that eventually some water will not be safe to drink and will require you to use [water purification tablets](https://dayz.fandom.com/wiki/Water_Purification_Tablets) or boil it in order for it to be consumable without causing sickness.
+
+A player can also hydrate themselves by drinking [cans of soda](https://dayz.fandom.com/wiki/Soda_Can). Water can be consumed from a [water bottle](https://dayz.fandom.com/wiki/PET_Bottle) or a [canteen](https://dayz.fandom.com/wiki/Canteen) as well, all which can be refilled at one of the above mentioned sources of water.
+
