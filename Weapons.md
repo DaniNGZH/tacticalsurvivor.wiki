@@ -59,6 +59,7 @@ Ranged weapons are weapons that fire a projectile and are used in mid- to long-r
 * DB4-Ursus `12 Gauge Bullet`
 * M870 `12 Gauge Bullet`
 * M870 Tactical `12 Gauge Bullet`
+* M1014 Battle `12 Gauge Bullet`
 * Saiga-12 `12 Gauge Bullet`
 
 **Submachine Guns**
